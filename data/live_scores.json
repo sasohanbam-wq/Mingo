@@ -1,8 +1,8 @@
 {
   "version": 2,
   "model": "MINGO v2 gate-first",
-  "calculated_at": "2026-12-17T21:50:13+09:00",
-  "calculated_at_label": "2026-12-17 21:50 KST",
+  "calculated_at": "2026-12-17T23:16:44+09:00",
+  "calculated_at_label": "2026-12-17 23:16 KST",
   "market_state": "closed",
   "expected_completed_session": "2026-12-17",
   "market_regime": {
@@ -1317,7 +1317,7 @@
           "ma50": 65739
         }
       ],
-      "calculated_at": "2026-12-17T21:50:13+09:00",
+      "calculated_at": "2026-12-17T23:16:44+09:00",
       "data_status": "valid",
       "quote_valid": true,
       "evidence_status": "incomplete",
@@ -2073,7 +2073,7 @@
           "ma50": 20957
         }
       ],
-      "calculated_at": "2026-12-17T21:50:13+09:00",
+      "calculated_at": "2026-12-17T23:16:44+09:00",
       "data_status": "valid",
       "quote_valid": true,
       "evidence_status": "incomplete",
@@ -2160,7 +2160,7 @@
       "rs_basis_date": "26.12.09",
       "rs_basis_price": 24450,
       "rs_status": "stale_fallback",
-      "se_market_cap": "2,272억 원",
+      "se_market_cap": "2,279억 원",
       "se_high52": null,
       "se_low52": null,
       "se_pos52": 58,
@@ -2824,7 +2824,7 @@
           "ma50": 40136
         }
       ],
-      "calculated_at": "2026-12-17T21:50:13+09:00",
+      "calculated_at": "2026-12-17T23:16:44+09:00",
       "data_status": "valid",
       "quote_valid": true,
       "evidence_status": "incomplete",
@@ -3571,7 +3571,7 @@
           "ma50": 14796
         }
       ],
-      "calculated_at": "2026-12-17T21:50:13+09:00",
+      "calculated_at": "2026-12-17T23:16:44+09:00",
       "data_status": "valid",
       "quote_valid": true,
       "evidence_status": "incomplete",
@@ -4324,7 +4324,7 @@
           "ma50": 27364
         }
       ],
-      "calculated_at": "2026-12-17T21:50:13+09:00",
+      "calculated_at": "2026-12-17T23:16:44+09:00",
       "data_status": "valid",
       "quote_valid": true,
       "evidence_status": "incomplete",
@@ -5071,7 +5071,7 @@
           "ma50": 39580
         }
       ],
-      "calculated_at": "2026-12-17T21:50:13+09:00",
+      "calculated_at": "2026-12-17T23:16:44+09:00",
       "data_status": "valid",
       "quote_valid": true,
       "evidence_status": "incomplete",
@@ -5818,7 +5818,7 @@
           "ma50": 16862
         }
       ],
-      "calculated_at": "2026-12-17T21:50:13+09:00",
+      "calculated_at": "2026-12-17T23:16:44+09:00",
       "data_status": "valid",
       "quote_valid": true,
       "evidence_status": "incomplete",
@@ -5907,7 +5907,7 @@
       "rs_basis_date": "26.12.09",
       "rs_basis_price": 22300,
       "rs_status": "stale_fallback",
-      "se_market_cap": "5,247억 원",
+      "se_market_cap": "5,210억 원",
       "se_high52": null,
       "se_low52": null,
       "se_pos52": 35,
@@ -6571,7 +6571,7 @@
           "ma50": 34196
         }
       ],
-      "calculated_at": "2026-12-17T21:50:13+09:00",
+      "calculated_at": "2026-12-17T23:16:44+09:00",
       "data_status": "valid",
       "quote_valid": true,
       "evidence_status": "incomplete",
@@ -7322,7 +7322,7 @@
           "ma50": 44396
         }
       ],
-      "calculated_at": "2026-12-17T21:50:13+09:00",
+      "calculated_at": "2026-12-17T23:16:44+09:00",
       "data_status": "valid",
       "quote_valid": true,
       "evidence_status": "incomplete",
@@ -8080,7 +8080,7 @@
           "ma50": 90994
         }
       ],
-      "calculated_at": "2026-12-17T21:50:13+09:00",
+      "calculated_at": "2026-12-17T23:16:44+09:00",
       "data_status": "valid",
       "quote_valid": true,
       "evidence_status": "incomplete",
@@ -8831,7 +8831,7 @@
           "ma50": 115294
         }
       ],
-      "calculated_at": "2026-12-17T21:50:13+09:00",
+      "calculated_at": "2026-12-17T23:16:44+09:00",
       "data_status": "valid",
       "quote_valid": true,
       "evidence_status": "incomplete",
@@ -9583,7 +9583,7 @@
           "ma50": 7552
         }
       ],
-      "calculated_at": "2026-12-17T21:50:13+09:00",
+      "calculated_at": "2026-12-17T23:16:44+09:00",
       "data_status": "valid",
       "quote_valid": true,
       "evidence_status": "incomplete",
@@ -9669,7 +9669,7 @@
       "rs_basis_date": "26.12.09",
       "rs_basis_price": 7810,
       "rs_status": "stale_fallback",
-      "se_market_cap": "1,469억 원",
+      "se_market_cap": "1,474억 원",
       "se_high52": null,
       "se_low52": null,
       "se_pos52": 19,
@@ -10333,7 +10333,7 @@
           "ma50": 22631
         }
       ],
-      "calculated_at": "2026-12-17T21:50:13+09:00",
+      "calculated_at": "2026-12-17T23:16:44+09:00",
       "data_status": "valid",
       "quote_valid": true,
       "evidence_status": "incomplete",
@@ -11080,7 +11080,7 @@
           "ma50": 257060
         }
       ],
-      "calculated_at": "2026-12-17T21:50:13+09:00",
+      "calculated_at": "2026-12-17T23:16:44+09:00",
       "data_status": "valid",
       "quote_valid": true,
       "evidence_status": "incomplete",
@@ -11831,7 +11831,7 @@
           "ma50": 26462
         }
       ],
-      "calculated_at": "2026-12-17T21:50:13+09:00",
+      "calculated_at": "2026-12-17T23:16:44+09:00",
       "data_status": "valid",
       "quote_valid": true,
       "evidence_status": "incomplete",
@@ -11918,10 +11918,10 @@
       "rs_basis_date": "26.12.08",
       "rs_basis_price": 30650,
       "rs_status": "stale_fallback",
-      "se_market_cap": "2,192억 원",
+      "se_market_cap": "2,213억 원",
       "se_high52": null,
       "se_low52": null,
-      "se_pos52": 22,
+      "se_pos52": 23,
       "se_quarterly": [
         {
           "q": "26.3Q",
@@ -12582,7 +12582,7 @@
           "ma50": 29384
         }
       ],
-      "calculated_at": "2026-12-17T21:50:13+09:00",
+      "calculated_at": "2026-12-17T23:16:44+09:00",
       "data_status": "valid",
       "quote_valid": true,
       "evidence_status": "incomplete",
@@ -13334,7 +13334,7 @@
           "ma50": 12278
         }
       ],
-      "calculated_at": "2026-12-17T21:50:13+09:00",
+      "calculated_at": "2026-12-17T23:16:44+09:00",
       "data_status": "valid",
       "quote_valid": true,
       "evidence_status": "incomplete",
@@ -14088,7 +14088,7 @@
           "ma50": 37366
         }
       ],
-      "calculated_at": "2026-12-17T21:50:13+09:00",
+      "calculated_at": "2026-12-17T23:16:44+09:00",
       "data_status": "valid",
       "quote_valid": true,
       "evidence_status": "incomplete",
@@ -14844,7 +14844,7 @@
           "ma50": 40201
         }
       ],
-      "calculated_at": "2026-12-17T21:50:13+09:00",
+      "calculated_at": "2026-12-17T23:16:44+09:00",
       "data_status": "valid",
       "quote_valid": true,
       "evidence_status": "incomplete",
@@ -15594,7 +15594,7 @@
           "ma50": 33738
         }
       ],
-      "calculated_at": "2026-12-17T21:50:13+09:00",
+      "calculated_at": "2026-12-17T23:16:44+09:00",
       "data_status": "valid",
       "quote_valid": true,
       "evidence_status": "incomplete",
@@ -15682,10 +15682,10 @@
       "rs_basis_date": "26.12.09",
       "rs_basis_price": 32200,
       "rs_status": "stale_fallback",
-      "se_market_cap": "4,424억 원",
+      "se_market_cap": "4,481억 원",
       "se_high52": null,
       "se_low52": null,
-      "se_pos52": 21,
+      "se_pos52": 22,
       "se_quarterly": [
         {
           "q": "26.3Q",
@@ -16346,7 +16346,7 @@
           "ma50": 83566
         }
       ],
-      "calculated_at": "2026-12-17T21:50:13+09:00",
+      "calculated_at": "2026-12-17T23:16:44+09:00",
       "data_status": "valid",
       "quote_valid": true,
       "evidence_status": "incomplete",
@@ -17095,7 +17095,7 @@
           "ma50": 25552
         }
       ],
-      "calculated_at": "2026-12-17T21:50:13+09:00",
+      "calculated_at": "2026-12-17T23:16:44+09:00",
       "data_status": "valid",
       "quote_valid": true,
       "evidence_status": "incomplete",
@@ -17856,7 +17856,7 @@
           "ma50": 354980
         }
       ],
-      "calculated_at": "2026-12-17T21:50:13+09:00",
+      "calculated_at": "2026-12-17T23:16:44+09:00",
       "data_status": "valid",
       "quote_valid": true,
       "evidence_status": "incomplete",
@@ -18616,7 +18616,7 @@
           "ma50": 29747
         }
       ],
-      "calculated_at": "2026-12-17T21:50:13+09:00",
+      "calculated_at": "2026-12-17T23:16:44+09:00",
       "data_status": "valid",
       "quote_valid": true,
       "evidence_status": "incomplete",
@@ -19363,7 +19363,7 @@
           "ma50": 34613
         }
       ],
-      "calculated_at": "2026-12-17T21:50:13+09:00",
+      "calculated_at": "2026-12-17T23:16:44+09:00",
       "data_status": "valid",
       "quote_valid": true,
       "evidence_status": "incomplete",
@@ -20124,7 +20124,7 @@
           "ma50": 7601
         }
       ],
-      "calculated_at": "2026-12-17T21:50:13+09:00",
+      "calculated_at": "2026-12-17T23:16:44+09:00",
       "data_status": "valid",
       "quote_valid": true,
       "evidence_status": "incomplete",
@@ -20874,7 +20874,7 @@
           "ma50": 24063
         }
       ],
-      "calculated_at": "2026-12-17T21:50:13+09:00",
+      "calculated_at": "2026-12-17T23:16:44+09:00",
       "data_status": "valid",
       "quote_valid": true,
       "evidence_status": "incomplete",
