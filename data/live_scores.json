@@ -1,8 +1,8 @@
 {
   "version": 2,
   "model": "MINGO v2 gate-first",
-  "calculated_at": "2026-12-25T22:31:05+09:00",
-  "calculated_at_label": "2026-12-25 22:31 KST",
+  "calculated_at": "2026-12-25T23:43:48+09:00",
+  "calculated_at_label": "2026-12-25 23:43 KST",
   "market_state": "holiday_or_weekend",
   "expected_completed_session": "2026-12-24",
   "market_regime": {
@@ -1273,7 +1273,7 @@
           "ma50": 29529
         }
       ],
-      "calculated_at": "2026-12-25T22:31:05+09:00",
+      "calculated_at": "2026-12-25T23:43:48+09:00",
       "data_status": "valid",
       "quote_valid": true,
       "evidence_status": "incomplete",
@@ -2025,7 +2025,7 @@
           "ma50": 40859
         }
       ],
-      "calculated_at": "2026-12-25T22:31:05+09:00",
+      "calculated_at": "2026-12-25T23:43:48+09:00",
       "data_status": "valid",
       "quote_valid": true,
       "evidence_status": "incomplete",
@@ -2772,7 +2772,7 @@
           "ma50": 17307
         }
       ],
-      "calculated_at": "2026-12-25T22:31:05+09:00",
+      "calculated_at": "2026-12-25T23:43:48+09:00",
       "data_status": "valid",
       "quote_valid": true,
       "evidence_status": "incomplete",
@@ -3525,7 +3525,7 @@
           "ma50": 15180
         }
       ],
-      "calculated_at": "2026-12-25T22:31:05+09:00",
+      "calculated_at": "2026-12-25T23:43:48+09:00",
       "data_status": "valid",
       "quote_valid": true,
       "evidence_status": "incomplete",
@@ -4278,7 +4278,7 @@
           "ma50": 34285
         }
       ],
-      "calculated_at": "2026-12-25T22:31:05+09:00",
+      "calculated_at": "2026-12-25T23:43:48+09:00",
       "data_status": "valid",
       "quote_valid": true,
       "evidence_status": "incomplete",
@@ -5029,7 +5029,7 @@
           "ma50": 21105
         }
       ],
-      "calculated_at": "2026-12-25T22:31:05+09:00",
+      "calculated_at": "2026-12-25T23:43:48+09:00",
       "data_status": "valid",
       "quote_valid": true,
       "evidence_status": "incomplete",
@@ -5780,7 +5780,7 @@
           "ma50": 65587
         }
       ],
-      "calculated_at": "2026-12-25T22:31:05+09:00",
+      "calculated_at": "2026-12-25T23:43:48+09:00",
       "data_status": "valid",
       "quote_valid": true,
       "evidence_status": "incomplete",
@@ -6536,7 +6536,7 @@
           "ma50": 26397
         }
       ],
-      "calculated_at": "2026-12-25T22:31:05+09:00",
+      "calculated_at": "2026-12-25T23:43:48+09:00",
       "data_status": "valid",
       "quote_valid": true,
       "evidence_status": "incomplete",
@@ -7287,7 +7287,7 @@
           "ma50": 28201
         }
       ],
-      "calculated_at": "2026-12-25T22:31:05+09:00",
+      "calculated_at": "2026-12-25T23:43:48+09:00",
       "data_status": "valid",
       "quote_valid": true,
       "evidence_status": "incomplete",
@@ -8034,7 +8034,7 @@
           "ma50": 39523
         }
       ],
-      "calculated_at": "2026-12-25T22:31:05+09:00",
+      "calculated_at": "2026-12-25T23:43:48+09:00",
       "data_status": "valid",
       "quote_valid": true,
       "evidence_status": "incomplete",
@@ -8781,7 +8781,7 @@
           "ma50": 7488
         }
       ],
-      "calculated_at": "2026-12-25T22:31:05+09:00",
+      "calculated_at": "2026-12-25T23:43:48+09:00",
       "data_status": "valid",
       "quote_valid": true,
       "evidence_status": "incomplete",
@@ -9531,7 +9531,7 @@
           "ma50": 82268
         }
       ],
-      "calculated_at": "2026-12-25T22:31:05+09:00",
+      "calculated_at": "2026-12-25T23:43:48+09:00",
       "data_status": "valid",
       "quote_valid": true,
       "evidence_status": "incomplete",
@@ -10280,7 +10280,7 @@
           "ma50": 39608
         }
       ],
-      "calculated_at": "2026-12-25T22:31:05+09:00",
+      "calculated_at": "2026-12-25T23:43:48+09:00",
       "data_status": "valid",
       "quote_valid": true,
       "evidence_status": "incomplete",
@@ -11030,7 +11030,7 @@
           "ma50": 22479
         }
       ],
-      "calculated_at": "2026-12-25T22:31:05+09:00",
+      "calculated_at": "2026-12-25T23:43:48+09:00",
       "data_status": "valid",
       "quote_valid": true,
       "evidence_status": "incomplete",
@@ -11777,7 +11777,7 @@
           "ma50": 43618
         }
       ],
-      "calculated_at": "2026-12-25T22:31:05+09:00",
+      "calculated_at": "2026-12-25T23:43:48+09:00",
       "data_status": "valid",
       "quote_valid": true,
       "evidence_status": "incomplete",
@@ -12535,7 +12535,7 @@
           "ma50": 33291
         }
       ],
-      "calculated_at": "2026-12-25T22:31:05+09:00",
+      "calculated_at": "2026-12-25T23:43:48+09:00",
       "data_status": "valid",
       "quote_valid": true,
       "evidence_status": "incomplete",
@@ -13296,7 +13296,7 @@
           "ma50": 85514
         }
       ],
-      "calculated_at": "2026-12-25T22:31:05+09:00",
+      "calculated_at": "2026-12-25T23:43:48+09:00",
       "data_status": "valid",
       "quote_valid": true,
       "evidence_status": "incomplete",
@@ -14047,7 +14047,7 @@
           "ma50": 32553
         }
       ],
-      "calculated_at": "2026-12-25T22:31:05+09:00",
+      "calculated_at": "2026-12-25T23:43:48+09:00",
       "data_status": "valid",
       "quote_valid": true,
       "evidence_status": "incomplete",
@@ -14799,7 +14799,7 @@
           "ma50": 258220
         }
       ],
-      "calculated_at": "2026-12-25T22:31:05+09:00",
+      "calculated_at": "2026-12-25T23:43:48+09:00",
       "data_status": "valid",
       "quote_valid": true,
       "evidence_status": "incomplete",
@@ -15550,7 +15550,7 @@
           "ma50": 25050
         }
       ],
-      "calculated_at": "2026-12-25T22:31:05+09:00",
+      "calculated_at": "2026-12-25T23:43:48+09:00",
       "data_status": "valid",
       "quote_valid": true,
       "evidence_status": "incomplete",
@@ -16311,7 +16311,7 @@
           "ma50": 11580
         }
       ],
-      "calculated_at": "2026-12-25T22:31:05+09:00",
+      "calculated_at": "2026-12-25T23:43:48+09:00",
       "data_status": "valid",
       "quote_valid": true,
       "evidence_status": "incomplete",
@@ -17065,7 +17065,7 @@
           "ma50": 110982
         }
       ],
-      "calculated_at": "2026-12-25T22:31:05+09:00",
+      "calculated_at": "2026-12-25T23:43:48+09:00",
       "data_status": "valid",
       "quote_valid": true,
       "evidence_status": "incomplete",
@@ -17817,7 +17817,7 @@
           "ma50": 36102
         }
       ],
-      "calculated_at": "2026-12-25T22:31:05+09:00",
+      "calculated_at": "2026-12-25T23:43:48+09:00",
       "data_status": "valid",
       "quote_valid": true,
       "evidence_status": "incomplete",
@@ -18573,7 +18573,7 @@
           "ma50": 27466
         }
       ],
-      "calculated_at": "2026-12-25T22:31:05+09:00",
+      "calculated_at": "2026-12-25T23:43:48+09:00",
       "data_status": "valid",
       "quote_valid": true,
       "evidence_status": "incomplete",
@@ -19320,7 +19320,7 @@
           "ma50": 336960
         }
       ],
-      "calculated_at": "2026-12-25T22:31:05+09:00",
+      "calculated_at": "2026-12-25T23:43:48+09:00",
       "data_status": "valid",
       "quote_valid": true,
       "evidence_status": "incomplete",
@@ -20080,7 +20080,7 @@
           "ma50": 7167
         }
       ],
-      "calculated_at": "2026-12-25T22:31:05+09:00",
+      "calculated_at": "2026-12-25T23:43:48+09:00",
       "data_status": "valid",
       "quote_valid": true,
       "evidence_status": "incomplete",
@@ -20830,7 +20830,7 @@
           "ma50": 23039
         }
       ],
-      "calculated_at": "2026-12-25T22:31:05+09:00",
+      "calculated_at": "2026-12-25T23:43:48+09:00",
       "data_status": "valid",
       "quote_valid": true,
       "evidence_status": "incomplete",
